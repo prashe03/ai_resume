@@ -2,6 +2,8 @@
 
 A complete full-stack web application that parses candidate resumes (PDF, DOCX, TXT, or pasted text), extracts structured profile information, evaluates fit against any job description with a multi-factor similarity score, identifies matching and missing skills, suggests prioritized skills to learn with an interactive score simulator, and presents results in a modern analytics dashboard.
 
+Open https://ai-resume-b1af-sage.vercel.app/ in your browser.
+
 ## Features
 
 - **Resume Upload & Structured Extraction**: Upload `.pdf`, `.docx`, or `.txt` resumes (or paste text) to extract contact details, summary, categorized skills, work experience timeline, education, projects, and certifications.
@@ -29,5 +31,3 @@ cd backend
 cd frontend
 npm run dev
 ```
-
-Open http://localhost:5173 in your browser.

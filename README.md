@@ -2,7 +2,7 @@
 
 A complete full-stack web application that parses candidate resumes (PDF, DOCX, TXT, or pasted text), extracts structured profile information, evaluates fit against any job description with a multi-factor similarity score, identifies matching and missing skills, suggests prioritized skills to learn with an interactive score simulator, and presents results in a modern analytics dashboard.
 
-Open https://ai-resume-b1af-sage.vercel.app/ in your browser.
+## Intern ID : CIS753
 
 ## Features
 
